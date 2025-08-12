@@ -1,0 +1,35 @@
+﻿@model FA.JustBlog.Core.Models.Post
+
+<head>
+    <link href="~/Content/css/image.css" rel='stylesheet' />
+</head>
+
+<!-- Page Header -->
+<header class="masthead" id="post_sample_image">
+    <div class="overlay"></div>
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-8 col-md-10 mx-auto">
+                <div class="site-heading">
+                    <h1>@Html.DisplayFor(model => model.Title)</h1>
+                    <span class="subheading">@Html.DisplayFor(model => model.PostContent)</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</header>
+
+<div class="row">
+    <div class="col-lg-8 col-md-10 mx-auto">
+        <div class="dl-horizontal">
+            <p class="post-subtitle" style="font-size: 200%">
+                @Html.DisplayFor(model => model.ShortDescription)
+            </p>
+        </div>
+
+        <p>
+            @Html.ActionLink("Back to List", "Index")
+        </p>
+    </div>
+</div>
+

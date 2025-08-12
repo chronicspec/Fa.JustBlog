@@ -1,0 +1,12 @@
+﻿@model IEnumerable<FA.JustBlog.Core.Models.Category>
+
+
+@foreach (var item in Model)
+{
+    <p class="nav-item" style=" font-size: 12px; font-weight: 800; letter-spacing: 1px; text-transform: uppercase;">
+        @*@Html.ActionLink(item.Name, "ByCategory", "Posts", new { categoryId = item.Id }, null)*@
+        @Html.ActionLink(item.Name, "ByCategoryName", "Posts", new { name = item.Name }, null)
+        @*<a class="nav-link" href="#">@Html.DisplayFor(modelItem => item.Name)</a>*@
+    </p>
+}
+

@@ -1,0 +1,30 @@
+C:\Users\Tien Anh\Desktop\FA.JustBlog\FA.JustBlog.Core\bin\Debug\FA.JustBlog.Core.dll.config
+C:\Users\Tien Anh\Desktop\FA.JustBlog\FA.JustBlog.Core\bin\Debug\FA.JustBlog.Core.dll
+C:\Users\Tien Anh\Desktop\FA.JustBlog\FA.JustBlog.Core\bin\Debug\FA.JustBlog.Core.pdb
+C:\Users\Tien Anh\Desktop\FA.JustBlog\FA.JustBlog.Core\bin\Debug\EntityFramework.dll
+C:\Users\Tien Anh\Desktop\FA.JustBlog\FA.JustBlog.Core\bin\Debug\EntityFramework.SqlServer.dll
+C:\Users\Tien Anh\Desktop\FA.JustBlog\FA.JustBlog.Core\bin\Debug\EntityFramework.xml
+C:\Users\Tien Anh\Desktop\FA.JustBlog\FA.JustBlog.Core\bin\Debug\EntityFramework.SqlServer.xml
+C:\Users\Tien Anh\Desktop\FA.JustBlog\FA.JustBlog.Core\obj\Debug\FA.JustBlog.Core.Migrations.updatev1.resources
+C:\Users\Tien Anh\Desktop\FA.JustBlog\FA.JustBlog.Core\obj\Debug\FA.JustBlog.Core.csproj.GenerateResource.cache
+C:\Users\Tien Anh\Desktop\FA.JustBlog\FA.JustBlog.Core\obj\Debug\FA.JustBlog.Core.csproj.CoreCompileInputs.cache
+C:\Users\Tien Anh\Desktop\FA.JustBlog\FA.JustBlog.Core\obj\Debug\FA.JustBlog.Core.csproj.CopyComplete
+C:\Users\Tien Anh\Desktop\FA.JustBlog\FA.JustBlog.Core\obj\Debug\FA.JustBlog.Core.dll
+C:\Users\Tien Anh\Desktop\FA.JustBlog\FA.JustBlog.Core\obj\Debug\FA.JustBlog.Core.pdb
+C:\Users\Tien Anh\Desktop\FA.JustBlog\FA.JustBlog.Core\obj\Debug\FA.JustBlog.Core.csprojAssemblyReference.cache
+C:\Users\Tien Anh\Desktop\FA.JustBlog\FA.JustBlog.Core\obj\Debug\FA.JustBlog.Core.Migrations.updatev2.resources
+C:\Users\dell\Desktop\FA.JustBlog\FA.JustBlog\FA.JustBlog.Core\bin\Debug\FA.JustBlog.Core.dll.config
+C:\Users\dell\Desktop\FA.JustBlog\FA.JustBlog\FA.JustBlog.Core\bin\Debug\FA.JustBlog.Core.dll
+C:\Users\dell\Desktop\FA.JustBlog\FA.JustBlog\FA.JustBlog.Core\bin\Debug\FA.JustBlog.Core.pdb
+C:\Users\dell\Desktop\FA.JustBlog\FA.JustBlog\FA.JustBlog.Core\bin\Debug\EntityFramework.dll
+C:\Users\dell\Desktop\FA.JustBlog\FA.JustBlog\FA.JustBlog.Core\bin\Debug\EntityFramework.SqlServer.dll
+C:\Users\dell\Desktop\FA.JustBlog\FA.JustBlog\FA.JustBlog.Core\bin\Debug\EntityFramework.xml
+C:\Users\dell\Desktop\FA.JustBlog\FA.JustBlog\FA.JustBlog.Core\bin\Debug\EntityFramework.SqlServer.xml
+C:\Users\dell\Desktop\FA.JustBlog\FA.JustBlog\FA.JustBlog.Core\obj\Debug\FA.JustBlog.Core.Migrations.updatev1.resources
+C:\Users\dell\Desktop\FA.JustBlog\FA.JustBlog\FA.JustBlog.Core\obj\Debug\FA.JustBlog.Core.Migrations.updatev2.resources
+C:\Users\dell\Desktop\FA.JustBlog\FA.JustBlog\FA.JustBlog.Core\obj\Debug\FA.JustBlog.Core.csproj.GenerateResource.cache
+C:\Users\dell\Desktop\FA.JustBlog\FA.JustBlog\FA.JustBlog.Core\obj\Debug\FA.JustBlog.Core.csproj.CoreCompileInputs.cache
+C:\Users\dell\Desktop\FA.JustBlog\FA.JustBlog\FA.JustBlog.Core\obj\Debug\FA.JustBlog.Core.csproj.CopyComplete
+C:\Users\dell\Desktop\FA.JustBlog\FA.JustBlog\FA.JustBlog.Core\obj\Debug\FA.JustBlog.Core.dll
+C:\Users\dell\Desktop\FA.JustBlog\FA.JustBlog\FA.JustBlog.Core\obj\Debug\FA.JustBlog.Core.pdb
+C:\Users\dell\Desktop\FA.JustBlog\FA.JustBlog\FA.JustBlog.Core\obj\Debug\FA.JustBlog.Core.csprojAssemblyReference.cache

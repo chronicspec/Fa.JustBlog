@@ -1,0 +1,48 @@
+﻿@model IEnumerable<FA.JustBlog.Core.Models.Post>
+
+<head>
+    <link href="~/Content/css/image.css" rel='stylesheet' />
+</head>
+
+<!-- Page Header -->
+<header class="masthead" id="store_image">
+    <div class="overlay"></div>
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-8 col-md-10 mx-auto">
+                <div class="site-heading">
+                    <h1>Show all Posts</h1>
+                    <span class="subheading">Category</span>
+                </div>
+            </div>
+        </div>
+    </div>
+</header>
+
+<div class="row">
+    <div class="col-lg-8 col-md-10 mx-auto">
+        <hr />
+        @foreach (var post in Model)
+        {
+            <div class="post-preview">
+                <a href="@post.UrlSlug">
+                    <h2 class="post-title">
+                        @Html.ActionLink(post.Title, "Details", "Posts", new { @year = post.PostedOn.Year, month = post.PostedOn.Month.ToString("00"), title = post.UrlSlug }, null)
+                    </h2>
+                </a>
+                <p class="post-meta">
+                    Posted on @post.PostedOn.ToString("dd/MM/yyyy hh:mm:ss tt") with rate @post.Rate.ToString("0.00") by @post.ViewCount view(s)
+                </p>
+                <h3 class="post-subtitle">
+                    @post.ShortDescription
+                </h3>
+            </div>
+            <hr>
+        }
+        <!-- Pager -->
+        <div class="clearfix">
+            <a class="btn btn-primary float-left" href="#" name="previous">&larr;</a>
+            <a class="btn btn-primary float-right" href="#" name="next">&rarr;</a>
+        </div>
+    </div>
+</div>

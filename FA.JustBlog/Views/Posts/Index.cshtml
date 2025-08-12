@@ -1,0 +1,55 @@
+﻿@model IEnumerable<FA.JustBlog.Core.Models.Post>
+
+<head>
+    <link href="~/Content/css/image.css" rel='stylesheet' />
+</head>
+
+<!-- Page Header -->
+<header class="masthead" id="post_image">
+    <div class="overlay"></div>
+    <div class="container">
+        <div class="row">
+            <div class="col-lg-8 col-md-10 mx-auto">
+                <div class="site-heading">
+                    <h1>Show all Post</h1>
+                    <span class="subheading"></span>
+                </div>
+            </div>
+        </div>
+    </div>
+</header>
+
+<div class="container">
+    <div class="row">
+        <div class="col-lg-8 col-md-10 mx-auto">
+            @foreach (var post in Model)
+            {
+                <div class="post-preview">
+                    <a href="@post.UrlSlug">
+                        <h2 class="post-title">
+                            @Html.ActionLink(post.Title, "Details", "Posts", new { @year = post.PostedOn.Year, month = post.PostedOn.Month.ToString("00"), title = post.UrlSlug }, null)
+                        </h2>
+                    </a>
+                    <p class="post-meta">
+                        Posted on @post.PostedOn.ToString("dd/MM/yyyy hh:mm:ss tt") with rate @post.Rate.ToString("0.00") by @post.ViewCount view(s)
+                    </p>
+                    <h3 class="post-subtitle" style="font-weight: 300; margin: 0 0 10px;">
+                        @post.ShortDescription
+                    </h3>
+                </div>
+                <hr>
+            }
+            <!-- Pager -->
+            <div class="clearfix">
+                <a class="btn btn-primary float-left" href="#" name="previous">&larr; NEWER</a>
+                <a class="btn btn-primary float-right" href="#" name="next">OLDER &rarr;</a>
+            </div>
+        </div>
+        <div class="col-lg-4 col-md-12 mx-auto">
+            @{
+                Html.RenderAction("MostViewedPosts", "Posts");
+                Html.RenderAction("LastestPosts", "Posts");
+            }
+        </div>
+    </div>
+</div>

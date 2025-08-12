@@ -1,0 +1,71 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\Code\\FA.JustBlog\\FA.JustBlog\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{87D929DD-9810-48D7-9AFC-A74FF9C20784}|FA.JustBlog\\FA.JustBlog.csproj|e:\\code\\fa.justblog\\fa.justblog\\fa.justblog\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{87D929DD-9810-48D7-9AFC-A74FF9C20784}|FA.JustBlog\\FA.JustBlog.csproj|solutionrelative:fa.justblog\\controllers\\accountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B24BF60-516E-40F6-8F3F-E47D633CCC77}|FA.JustBlog.Core\\FA.JustBlog.Core.csproj|e:\\code\\fa.justblog\\fa.justblog\\fa.justblog.core\\data\\justbloginitializer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9B24BF60-516E-40F6-8F3F-E47D633CCC77}|FA.JustBlog.Core\\FA.JustBlog.Core.csproj|solutionrelative:fa.justblog.core\\data\\justbloginitializer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9B24BF60-516E-40F6-8F3F-E47D633CCC77}|FA.JustBlog.Core\\FA.JustBlog.Core.csproj|e:\\code\\fa.justblog\\fa.justblog\\fa.justblog.core\\data\\justblogcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9B24BF60-516E-40F6-8F3F-E47D633CCC77}|FA.JustBlog.Core\\FA.JustBlog.Core.csproj|solutionrelative:fa.justblog.core\\data\\justblogcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AccountController.cs",
+              "DocumentMoniker": "E:\\Code\\FA.JustBlog\\FA.JustBlog\\FA.JustBlog\\Controllers\\AccountController.cs",
+              "RelativeDocumentMoniker": "FA.JustBlog\\Controllers\\AccountController.cs",
+              "ToolTip": "E:\\Code\\FA.JustBlog\\FA.JustBlog\\FA.JustBlog\\Controllers\\AccountController.cs",
+              "RelativeToolTip": "FA.JustBlog\\Controllers\\AccountController.cs",
+              "ViewState": "AgIAADgBAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T15:57:06.444Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "JustBlogInitializer.cs",
+              "DocumentMoniker": "E:\\Code\\FA.JustBlog\\FA.JustBlog\\FA.JustBlog.Core\\Data\\JustBlogInitializer.cs",
+              "RelativeDocumentMoniker": "FA.JustBlog.Core\\Data\\JustBlogInitializer.cs",
+              "ToolTip": "E:\\Code\\FA.JustBlog\\FA.JustBlog\\FA.JustBlog.Core\\Data\\JustBlogInitializer.cs",
+              "RelativeToolTip": "FA.JustBlog.Core\\Data\\JustBlogInitializer.cs",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T15:56:55.663Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "JustBlogContext.cs",
+              "DocumentMoniker": "E:\\Code\\FA.JustBlog\\FA.JustBlog\\FA.JustBlog.Core\\Data\\JustBlogContext.cs",
+              "RelativeDocumentMoniker": "FA.JustBlog.Core\\Data\\JustBlogContext.cs",
+              "ToolTip": "E:\\Code\\FA.JustBlog\\FA.JustBlog\\FA.JustBlog.Core\\Data\\JustBlogContext.cs",
+              "RelativeToolTip": "FA.JustBlog.Core\\Data\\JustBlogContext.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-12T15:56:51.387Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

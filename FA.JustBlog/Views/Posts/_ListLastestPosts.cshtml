@@ -1,0 +1,52 @@
+﻿
+@model IEnumerable<FA.JustBlog.Core.Models.Post>
+
+<head>
+    <link href="~/Content/css/image.css" rel='stylesheet' />
+    <style>
+        .post-list-item > a > p {
+            font-size: 10px;
+        }
+
+        .post-list-item p {
+            margin: 0px;
+            font-style: italic;
+            overflow: hidden;
+            white-space: nowrap;
+            text-overflow: ellipsis;
+            font-size: 16px;
+        }
+
+        p {
+            line-height: 1.5;
+        }
+
+        .post-list-item > a > h6 {
+            font-size: 20px;
+        }
+
+        .post-list-item h6 {
+            overflow: hidden;
+            white-space: nowrap;
+            text-overflow: ellipsis;
+            font-weight: normal;
+        }
+    </style>
+</head>
+
+
+<h5 class="partial-head"> Lastest Posts: </h5>
+@foreach (var post in Model)
+{
+    <div class="post-list-item">
+        <a href="@post.UrlSlug">
+            <h6 class="post-title" style="font-size: 20px;">
+                @*@Html.ActionLink(post.Title, "Details", new { id = post.Id })*@
+                @Html.ActionLink(post.Title, "Details", "Posts", new { @year = post.PostedOn.Year, month = post.PostedOn.Month.ToString("00"), title = post.UrlSlug }, null)
+            </h6>
+            <p>
+                Posted on @post.PostedOn.ToString("MMM/dd hh:mm tt")
+            </p>
+        </a>
+    </div>
+}
